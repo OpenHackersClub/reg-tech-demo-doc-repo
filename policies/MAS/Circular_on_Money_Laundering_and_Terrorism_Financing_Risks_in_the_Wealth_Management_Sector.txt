@@ -1,0 +1,3 @@
+Description: This circular reminds financial institutions to remain vigilant against money laundering and terrorism financing (ML/TF) risks in the wealth management sector and sets out MAS's expectations for reviewing existing controls.
+Practical Example: A wealth management firm conducts a comprehensive risk assessment of its client portfolio, focusing on high-growth areas and high-risk clients, and implements enhanced due diligence measures to mitigate identified ML/TF risks.
+Citation: https://www.mas.gov.sg/regulation/regulations-and-guidance?entity_type=Financial%20Adviser&page=1&content_type=Circulars

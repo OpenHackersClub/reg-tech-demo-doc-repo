@@ -1,0 +1,3 @@
+Description: This circular explains revisions to Acts administered by MAS in the 2020 Revised Edition and clarifies how to reference these Acts in MAS-issued instruments and documents.
+Practical Example: A legal and compliance department within a financial institution updates all its internal and external documents to reflect the correct citations of MAS-administered Acts as per the 2020 Revised Editions.
+Citation: https://www.mas.gov.sg/regulation/regulations-and-guidance?entity_type=Financial%20Adviser&page=1&content_type=Circulars

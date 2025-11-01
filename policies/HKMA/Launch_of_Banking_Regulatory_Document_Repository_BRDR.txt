@@ -1,0 +1,3 @@
+Description: This circular announces the launch of a new online repository for banking regulatory documents, indicating a shift in how these documents will be accessed and managed.
+Practical Example: A compliance officer now uses the new BRDR to quickly find the latest regulatory circulars and guidelines, replacing the need to search through various older pages.
+Citation: https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/regulatory-resources/circulars/2025/20250331e1.pdf

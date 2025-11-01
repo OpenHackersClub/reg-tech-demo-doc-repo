@@ -1,0 +1,3 @@
+Description: This policy outlines requirements for financial institutions to implement investor identification mechanisms for Initial Public Offering (IPO) subscription services to enhance market transparency and integrity.
+Practical Example: A brokerage firm integrates a new system that captures and verifies the unique investor identification number for all clients participating in IPO subscriptions, ensuring compliance with regulatory requirements.
+Citation: https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/regulatory-resources/circulars/2025/20250328e1.pdf

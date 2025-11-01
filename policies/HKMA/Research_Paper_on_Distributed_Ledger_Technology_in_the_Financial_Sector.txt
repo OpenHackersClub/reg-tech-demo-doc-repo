@@ -1,0 +1,3 @@
+Description: This circular introduces a research paper exploring the opportunities and challenges of Distributed Ledger Technology (DLT) in the financial sector, indicating the HKMA's interest in understanding and potentially regulating this area.
+Practical Example: A financial institution reviews the research paper to understand the HKMA's perspective on DLT before investing in a blockchain-based payment system.
+Citation: https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/regulatory-resources/circulars/2025/20250319e1.pdf

@@ -1,0 +1,3 @@
+Description: This circular outlines measures financial institutions should adopt to prevent and combat authorized payment scams, where customers are tricked into authorizing payments to fraudsters.
+Practical Example: A bank introduces a mandatory cooling-off period for large first-time online transfers to new beneficiaries, during which the customer receives a call from the bank to verify the transaction.
+Citation: https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/regulatory-resources/circulars/2025/20250411e1.pdf

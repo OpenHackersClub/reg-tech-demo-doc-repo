@@ -1,0 +1,3 @@
+Description: This policy provides guidance on the regulatory expectations for financial institutions offering staking services for virtual assets, particularly when these services are provided alongside custodial services.
+Practical Example: A licensed virtual asset custodian offering staking services ensures that client assets used for staking are segregated, and clear disclosures are provided to clients regarding the risks and rewards associated with staking.
+Citation: https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/regulatory-resources/circulars/2025/20250407e1.pdf

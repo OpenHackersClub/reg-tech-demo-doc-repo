@@ -1,0 +1,3 @@
+Description: This circular outlines industry good practices and supervisory guidance for mitigating risks associated with using non-face-to-face technologies for customer due diligence (CDD), to be read with relevant AML/CFT notices.
+Practical Example: A financial institution implements a secure digital onboarding process that utilizes verified electronic identification and biometric authentication for non-face-to-face customer due diligence, ensuring compliance with AML/CFT regulations while enhancing customer convenience.
+Citation: https://www.mas.gov.sg/regulation/regulations-and-guidance?entity_type=Financial%20Adviser&page=1&content_type=Circulars

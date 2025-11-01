@@ -1,0 +1,3 @@
+Description: This circular provides additional guidance for financial institutions to ensure robust processes for effectively detecting and managing sanctions-related risks, highlighting the importance of Board and Senior Management oversight.
+Practical Example: A financial institution invests in advanced sanctions screening software and conducts regular training for its compliance team to identify and block transactions involving sanctioned entities or individuals, thereby mitigating sanctions-related risks.
+Citation: https://www.mas.gov.sg/regulation/regulations-and-guidance?entity_type=Financial%20Adviser&page=1&content_type=Circulars

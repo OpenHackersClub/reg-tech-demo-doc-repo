@@ -1,0 +1,3 @@
+Description: This policy likely pertains to the monitoring and handling of customer complaints within financial institutions.
+Practical Example: A bank implements a new system to track and categorize customer complaints, ensuring timely resolution and identifying recurring issues to improve service quality.
+Citation: https://www.hkma.gov.hk/eng/regulatory-resources/regulatory-guides/circulars/

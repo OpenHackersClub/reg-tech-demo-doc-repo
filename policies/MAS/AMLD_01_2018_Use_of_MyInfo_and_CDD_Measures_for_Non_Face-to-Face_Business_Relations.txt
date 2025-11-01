@@ -1,0 +1,3 @@
+Description: This circular provides guidance on using MyInfo as a verified source of identification and highlights considerations for non-face-to-face verification measures in customer due diligence.
+Practical Example: A financial institution integrates MyInfo into its digital customer onboarding process, allowing new clients to securely share their verified personal data, thereby streamlining the non-face-to-face customer due diligence process.
+Citation: https://www.mas.gov.sg/regulation/regulations-and-guidance?entity_type=Financial%20Adviser&page=1&content_type=Circulars

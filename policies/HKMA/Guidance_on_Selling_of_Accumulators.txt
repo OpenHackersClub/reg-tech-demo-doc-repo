@@ -1,0 +1,3 @@
+Description: This circular provides updated guidance and regulatory requirements for financial institutions involved in the selling of accumulator products, which are complex structured products.
+Practical Example: A wealth manager offering accumulator products ensures that all clients receive comprehensive risk disclosures, and that the product's suitability is thoroughly assessed based on the client's financial situation and risk appetite.
+Citation: https://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/regulatory-resources/circulars/2025/20250314e1.pdf
